@@ -1,0 +1,2 @@
+Info:
+Das neue Crossplay-Update ändert an den Texten wohl nur Kleinigkeiten. Die Übersetzung funktioniert nach wie vor, man muss sie nach dem Update nur neu drüberziehen. Bisher konnte ich keine Fehler feststellen. Allerdings habe ich keine Konsole. Wenn da was ist, sehe ich es leider nicht.
